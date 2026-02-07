@@ -44,3 +44,5 @@ C:\VS stud work\BD\BD\obj\Debug\BD.csproj.CoreCompileInputs.cache
 C:\VS stud work\BD\BD\obj\Debug\BD.csproj.Up2Date
 C:\VS stud work\BD\BD\obj\Debug\BD.exe
 C:\VS stud work\BD\BD\obj\Debug\BD.pdb
+C:\VS stud work\BD\BD\obj\Debug\AddSessionWindow.baml
+C:\VS stud work\BD\BD\obj\Debug\AddSessionWindow.g.cs

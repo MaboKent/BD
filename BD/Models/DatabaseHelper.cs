@@ -46,8 +46,20 @@ namespace BD.Models
         {
             var sessions = new List<Session>();
             using (var conn = new NpgsqlConnection(_connectionString))
-            using (var cmd = new NpgsqlCommand(
-                "SELECT session_id, movie_id, hall_id, date, start_time, end_time, base_price, status FROM sessions ORDER BY date, start_time", conn))
+            using (var cmd = new NpgsqlCommand(@"
+        SELECT 
+            s.session_id, 
+            s.movie_id, 
+            s.hall_id, 
+            s.date, 
+            s.start_time, 
+            s.end_time, 
+            s.base_price, 
+            s.status,
+            m.title  -- Название фильма из таблицы movies
+        FROM sessions s
+        LEFT JOIN movies m ON s.movie_id = m.movie_id
+        ORDER BY s.date, s.start_time", conn))
             {
                 conn.Open();
                 using (var reader = cmd.ExecuteReader())
@@ -63,7 +75,8 @@ namespace BD.Models
                             start_time = reader.GetTimeSpan(4),
                             end_time = reader.GetTimeSpan(5),
                             base_price = reader.GetDecimal(6),
-                            status = reader.GetString(7)
+                            status = reader.GetString(7),
+                            movie_title = reader.IsDBNull(8) ? "Без названия" : reader.GetString(8)
                         });
                     }
                 }
@@ -80,7 +93,7 @@ namespace BD.Models
                 using (var cmd = new NpgsqlCommand(
                     "INSERT INTO sessions (movie_id, hall_id, date, start_time, end_time, base_price, status) VALUES (@movie_id, @hall_id, @date, @start_time, @end_time, @base_price, @status)", conn))
                 {
-                    cmd.Parameters.AddWithValue("movie_id", session.movie_id);
+                    cmd.Parameters.AddWithValue("movie_id", session.movie_title);
                     cmd.Parameters.AddWithValue("hall_id", session.hall_id);
                     cmd.Parameters.AddWithValue("date", session.date.Date);
                     cmd.Parameters.AddWithValue("start_time", session.start_time);

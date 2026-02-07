@@ -17,5 +17,6 @@ namespace BD.Models
         public TimeSpan end_time { get; set; }
         public decimal base_price { get; set; }
         public string status { get; set; }
+        public string movie_title { get; set; }
     }
 }

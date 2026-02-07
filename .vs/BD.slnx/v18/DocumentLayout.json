@@ -3,57 +3,65 @@
   "WorkspaceRootPath": "C:\\VS stud work\\BD\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\models\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\models\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\addsessionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\addsessionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\addsessionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\addsessionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C\\AppData\\Local\\Temp\\.vsdbgsrc\\306fec5fae0da1cc43f339c8f87692cf174434a3b7e440576c885cad8a841a0d\\BindingExpression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C\\AppData\\Local\\Temp\\.vsdbgsrc\\c85548b9ebc31856ad730fe79146a73d29d6bc4f01c61013bce9d8f5cd2cdf41\\RuntimeType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\models\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\models\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|c:\\vs stud work\\bd\\bd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|C:\\VS stud work\\BD\\bd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{140A90C8-C618-4EC0-9347-F722C7870082}|BD\\BD.csproj|solutionrelative:bd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -64,44 +72,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddSessionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\AddSessionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BD\\AddSessionWindow.xaml.cs",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\AddSessionWindow.xaml.cs",
+              "RelativeToolTip": "BD\\AddSessionWindow.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwCQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T08:04:09.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AdminWindow.xaml",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml",
-              "RelativeDocumentMoniker": "BD\\AdminWindow.xaml",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml",
-              "RelativeToolTip": "BD\\AdminWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-07T06:46:36.758Z",
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\Models\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "BD\\Models\\DatabaseHelper.cs",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\Models\\DatabaseHelper.cs",
+              "RelativeToolTip": "BD\\Models\\DatabaseHelper.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAApwFEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:47:30.617Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "LoginWindow.xaml.cs",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml.cs",
-              "RelativeDocumentMoniker": "BD\\LoginWindow.xaml.cs",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml.cs",
-              "RelativeToolTip": "BD\\LoginWindow.xaml.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAYwDIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-07T06:54:10.476Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AdminWindow.xaml.cs",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml.cs",
-              "RelativeDocumentMoniker": "BD\\AdminWindow.xaml.cs",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml.cs",
-              "RelativeToolTip": "BD\\AdminWindow.xaml.cs",
-              "ViewState": "AgIAAGwAAAAAAAAAAAAAAGcAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-07T06:54:29.037Z",
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BD\\MainWindow.xaml",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\MainWindow.xaml",
+              "RelativeToolTip": "BD\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T06:45:56.978Z",
               "EditorCaption": ""
             },
             {
@@ -112,14 +120,14 @@
               "RelativeDocumentMoniker": "BD\\Models\\Session.cs",
               "ToolTip": "C:\\VS stud work\\BD\\BD\\Models\\Session.cs",
               "RelativeToolTip": "BD\\Models\\Session.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-07T06:47:19.698Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "BindingExpression.cs",
               "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C\\AppData\\Local\\Temp\\.vsdbgsrc\\306fec5fae0da1cc43f339c8f87692cf174434a3b7e440576c885cad8a841a0d\\BindingExpression.cs",
               "RelativeDocumentMoniker": "..\\..\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C\\AppData\\Local\\Temp\\.vsdbgsrc\\306fec5fae0da1cc43f339c8f87692cf174434a3b7e440576c885cad8a841a0d\\BindingExpression.cs",
@@ -132,20 +140,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "App.config",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\App.config",
-              "RelativeDocumentMoniker": "BD\\App.config",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\App.config",
-              "RelativeToolTip": "BD\\App.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-02-07T06:47:35.984Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "RuntimeType.cs",
               "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C\\AppData\\Local\\Temp\\.vsdbgsrc\\c85548b9ebc31856ad730fe79146a73d29d6bc4f01c61013bce9d8f5cd2cdf41\\RuntimeType.cs",
               "RelativeDocumentMoniker": "..\\..\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C\\AppData\\Local\\Temp\\.vsdbgsrc\\c85548b9ebc31856ad730fe79146a73d29d6bc4f01c61013bce9d8f5cd2cdf41\\RuntimeType.cs",
@@ -158,20 +153,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "DatabaseHelper.cs",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\Models\\DatabaseHelper.cs",
-              "RelativeDocumentMoniker": "BD\\Models\\DatabaseHelper.cs",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\Models\\DatabaseHelper.cs",
-              "RelativeToolTip": "BD\\Models\\DatabaseHelper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "BD\\LoginWindow.xaml",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml",
+              "RelativeToolTip": "BD\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T06:46:23.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BD\\App.xaml.cs",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\App.xaml.cs",
+              "RelativeToolTip": "BD\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-07T06:47:30.617Z",
+              "WhenOpened": "2026-02-07T06:48:10.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\App.xaml",
+              "RelativeDocumentMoniker": "BD\\App.xaml",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\App.xaml",
+              "RelativeToolTip": "BD\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T06:47:56.611Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 4,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BD\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "BD\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAQwGYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:54:29.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "user.cs",
               "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\Models\\user.cs",
               "RelativeDocumentMoniker": "BD\\Models\\user.cs",
@@ -184,56 +214,56 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\App.config",
+              "RelativeDocumentMoniker": "BD\\App.config",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\App.config",
+              "RelativeToolTip": "BD\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-07T06:47:35.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddSessionWindow.xaml",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\AddSessionWindow.xaml",
+              "RelativeDocumentMoniker": "BD\\AddSessionWindow.xaml",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\AddSessionWindow.xaml",
+              "RelativeToolTip": "BD\\AddSessionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T08:03:44.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "BD\\AdminWindow.xaml",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\AdminWindow.xaml",
+              "RelativeToolTip": "BD\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T06:46:36.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "LoginWindow.xaml",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml",
-              "RelativeDocumentMoniker": "BD\\LoginWindow.xaml",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml",
-              "RelativeToolTip": "BD\\LoginWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-07T06:46:23.229Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\App.xaml.cs",
-              "RelativeDocumentMoniker": "BD\\App.xaml.cs",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\App.xaml.cs",
-              "RelativeToolTip": "BD\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BD\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\VS stud work\\BD\\BD\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "BD\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwDIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-07T06:48:10.217Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-07T06:54:10.476Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\App.xaml",
-              "RelativeDocumentMoniker": "BD\\App.xaml",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\App.xaml",
-              "RelativeToolTip": "BD\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-07T06:47:56.611Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "BD\\MainWindow.xaml",
-              "ToolTip": "C:\\VS stud work\\BD\\BD\\MainWindow.xaml",
-              "RelativeToolTip": "BD\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-07T06:45:56.978Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\VS stud work\\BD\\BD\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "BD\\MainWindow.xaml.cs",
@@ -241,8 +271,7 @@
               "RelativeToolTip": "BD\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-07T06:45:56.439Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-07T06:45:56.439Z"
             }
           ]
         }
