@@ -1,0 +1,22 @@
+﻿<Window x:Class="BD.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Админ-панель" Height="450" Width="750">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="Добавить" Click="AddSession_Click" Width="80" Margin="0,0,5,0"/>
+            <Button Content="Удалить" Click="DeleteSession_Click" Width="80" Margin="0,0,5,0"/>
+            <Button Content="Обновить" Click="RefreshButton_Click" Width="80"/>
+        </StackPanel>
+
+        <DataGrid x:Name="SessionsDataGrid" 
+                  Grid.Row="1"
+                  AutoGenerateColumns="True"
+                  CanUserAddRows="False"/>
+    </Grid>
+</Window>
